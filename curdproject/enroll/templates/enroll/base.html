@@ -1,0 +1,19 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>demo</title>
+    <link rel="stylesheet" href="{% static 'enroll/css/bootstrap.min.css' %}">
+  </head>
+  <body>
+      <div class="container mt-5">
+        <h2 class="text-center alert alert-danger">Function Based View ModelForm </h2>
+        {% block content %}{% endblock content%}
+      </div>
+      <script src="{% static 'enroll/js/jQuery.js' %}">
+      <script src="{% static 'enroll/js/bootstrap.min.js' %}">
+      <script src="{% static 'enroll/js/pooper.js' %}">   
+  </body>
+</html>
